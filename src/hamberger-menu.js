@@ -16,7 +16,6 @@ Vue.createApp({})
 					<li><a href="/characters.html">キャラクター一覧</a></li>
 					<li><a href="https://database.numbertales-radiann.net/">Creation Guidelines</a></li>
 					<li><a href="https://www.pixiv.net/users/44375569">原作者公式pixiv</a></li>
-					<li><a href="https://radiann-kswg.fanbox.cc/">原作者公式pixivFANBOX</a></li>
 					<li><a href="https://radiann-kswg.booth.pm/">原作者公式BOOTH</a></li>
 				</ul>
 			</div>
